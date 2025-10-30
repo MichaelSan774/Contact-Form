@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #d4f2d9;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.form-container {
+  width: 650px;
+  padding: 30px;
+  border-radius: 12px;
+  background-color: white;
+}
+
+h1 {
+  color: #000000;
+  margin-top: 0;
+  margin-bottom: 24px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+label {
+  display: block;
+  margin-bottom: 2px;
+  color: #2c3e50;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.required {
+  color: #27ae60;
+  margin-left: 4px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.input-group {
+  display: flex;
+  gap: 15px;
+}
+
+.input-group .form-group {
+  flex: 1;
+}
+
+.radio-group {
+  display: flex;
+  gap: 15px;
+  margin-top: 8px;
+}
+
+.radio-option {
+  flex: 1; 
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: white;
+}
+
+.radio-option:hover {
+  background-color: #f8f9fa;
+  border-color: #bdc3c7;
+}
+
+.radio-option input {
+  margin-right: 8px;
+  width: 16px;
+  height: 16px;
+}
+textarea {
+  height: 120px;
+  resize: vertical;
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.checkbox-group input {
+  margin-right: 10px;
+  margin-bottom: 8px;
+  margin-top: 7px;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: #0a7b64;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background-color: #086451;
+}
